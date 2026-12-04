@@ -16,7 +16,11 @@ Spot likely returns early, sort customer complaints, and help support agents ans
 | 5 | Business dashboard | Power BI | Not started |
 
 ## Data
-To be selected. Any synthetic data (such as tickets, policies or return flags) will be clearly labelled here.
+ASOS GraphReturns: anonymised online fashion retail return data, published as pickle files.
+- Source: https://osf.io/c793h/
+- Paper: https://arxiv.org/pdf/2302.14096
+- Raw data is not included in this repository.
+- Support tickets and return policies, when added, will be synthetic.
 
 ## Evaluation plan
 - Return-risk model: recall, F1, PR-AUC against a logistic regression baseline
